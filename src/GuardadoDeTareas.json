@@ -1,0 +1,94 @@
+[
+  {
+    "id": "b9972424-c03f-4504-b4f1-5553cc84f8d3",
+    "titulo": "Diseño de base de datos",
+    "descripcion": "Definir tablas, relaciones y claves del sistema de reservas.",
+    "estado": "En curso",
+    "dificultad": "Alta: ⭐⭐⭐",
+    "fechaCreacion": "2026-11-20T16:00:00.000Z",
+    "fechaVencimiento": "2026-12-08T21:00:00.000Z",
+    "eliminado": false,
+    "ultimaEdicion": "2026-12-02T13:30:00.000Z"
+  },
+  {
+    "id": "59ca9ffe-0881-4c02-9fa8-147d8cda3c79",
+    "titulo": "Migración de base de datos",
+    "descripcion": "Pasar los datos del sistema viejo al nuevo esquema.",
+    "estado": "Pendiente",
+    "dificultad": "Media: ⭐⭐",
+    "fechaCreacion": "2026-11-25T12:00:00.000Z",
+    "fechaVencimiento": "2026-12-28T21:00:00.000Z",
+    "eliminado": false
+  },
+  {
+    "id": "282ba675-98ed-4292-90d2-517c477e20d3",
+    "titulo": "Documentar API de usuarios",
+    "descripcion": "Escribir la documentación de los endpoints de alta, baja y consulta.",
+    "estado": "Terminada",
+    "dificultad": "Media: ⭐⭐",
+    "fechaCreacion": "2026-11-18T14:00:00.000Z",
+    "fechaVencimiento": "2026-12-05T21:00:00.000Z",
+    "eliminado": false,
+    "ultimaEdicion": "2026-12-04T19:45:00.000Z"
+  },
+  {
+    "id": "359258bb-5001-454c-a338-aedacb9a076d",
+    "titulo": "Pruebas de la API de usuarios",
+    "descripcion": "Escribir casos de prueba para los endpoints principales.",
+    "estado": "Pendiente",
+    "dificultad": "Alta: ⭐⭐⭐",
+    "fechaCreacion": "2026-11-22T18:00:00.000Z",
+    "fechaVencimiento": "2026-12-07T21:00:00.000Z",
+    "eliminado": false
+  },
+  {
+    "id": "d6798e65-b8cb-4ce0-934b-ecbbc1b3cf07",
+    "titulo": "Configurar servidor de pruebas",
+    "descripcion": "Instalar y dejar funcionando el entorno de staging.",
+    "estado": "Terminada",
+    "dificultad": "Alta: ⭐⭐⭐",
+    "fechaCreacion": "2026-11-15T13:00:00.000Z",
+    "fechaVencimiento": "2027-02-01T21:00:00.000Z",
+    "eliminado": false,
+    "ultimaEdicion": "2026-11-30T15:00:00.000Z"
+  },
+  {
+    "id": "eed6c435-62de-4778-bc06-9bf223eb66ba",
+    "titulo": "Revisar informe trimestral",
+    "descripcion": "Controlar cifras y redacción antes de enviarlo.",
+    "estado": "En curso",
+    "dificultad": "Media: ⭐⭐",
+    "fechaCreacion": "2026-12-01T12:30:00.000Z",
+    "fechaVencimiento": "2027-01-15T21:00:00.000Z",
+    "eliminado": false
+  },
+  {
+    "id": "3cd717e8-bc29-4ea9-89af-42464ab125a6",
+    "titulo": "Preparar presentación del sprint",
+    "descripcion": "Armar las diapositivas con lo logrado en el sprint.",
+    "estado": "Pendiente",
+    "dificultad": "Baja: ⭐",
+    "fechaCreacion": "2026-12-03T17:00:00.000Z",
+    "eliminado": false
+  },
+  {
+    "id": "0a2dc6b2-fa9b-40c5-ad65-69204171b8c0",
+    "titulo": "Actualizar dependencias del proyecto",
+    "descripcion": "Revisar paquetes desactualizados de npm.",
+    "estado": "Cancelada",
+    "dificultad": "Baja: ⭐",
+    "fechaCreacion": "2026-11-28T20:00:00.000Z",
+    "eliminado": false,
+    "ultimaEdicion": "2026-12-06T14:00:00.000Z"
+  },
+  {
+    "id": "e1d00dbf-91f0-45c0-ab2b-538331ae1adc",
+    "titulo": "Organizar reunión de equipo",
+    "descripcion": "Coordinar horario y temario con todo el equipo.",
+    "estado": "Pendiente",
+    "dificultad": "Baja: ⭐",
+    "fechaCreacion": "2026-11-26T11:00:00.000Z",
+    "eliminado": true,
+    "ultimaEdicion": "2026-12-01T12:00:00.000Z"
+  }
+]
